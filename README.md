@@ -4,6 +4,8 @@
 
 A solar-powered smart canopy concept for Al Khobar Corniche, designed for Saudi Arabia's hot-arid climate and aligned with Vision 2030.
 
+![NURAYA smart desert canopy concept, Al Khobar Corniche](images/nuraya-canopy.jpg)
+
 ## Concept
 - Photovoltaic canopy providing shade and renewable energy
 - Native, low-water planting beneath the canopy
